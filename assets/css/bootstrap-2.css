@@ -214,13 +214,13 @@ h6, .h6, h5, .h5, h4, .h4, h3, .h3, h2, .h2, h1, .h1 {
   color: var(--bs-heading-color);
 }
 
-h1, .h1 {
-  font-size: calc(1.375rem + 1.5vw);
+h1, .name {
+  font-size: 1.0rem;
 }
 
 @media (min-width: 1200px) {
   h1, .h1 {
-    font-size: 2.5rem;
+    font-size: 1.3rem;
   }
 }
 
@@ -11774,7 +11774,7 @@ background: linear-gradient(135deg, #7a41db, #7542b7, #6d33b8);
 }
 
 .resume-header .name {
-  font-size: 2.25rem;
+  font-size: 1.9rem;
   letter-spacing: 0.175rem;
   font-weight: 900;
   text-decoration: none;
@@ -11850,7 +11850,7 @@ background: linear-gradient(135deg, #7a41db, #7542b7, #6d33b8);
   top: 3px;
   width: 15px;
   height: 15px;
-  border: 4px solid #5a9bd2;
+  border: 4px solid #ef0fb7;
   background: white;
   border-radius: 50%;
 }
@@ -11872,11 +11872,12 @@ background: linear-gradient(135deg, #7a41db, #7542b7, #6d33b8);
 
 .resume-position-title {
   font-size: 1.125rem;
-  color: #434E5E;
+  color: #262a2f;
 }
 
 .resume-timeline-item-desc-heading {
   font-size: 1rem;
+  color: #3e0f88;
 }
 
 .resume-skills-cat {
@@ -11965,6 +11966,10 @@ background: linear-gradient(135deg, #7a41db, #7542b7, #6d33b8);
   animation: float 3s ease-in-out infinite;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+.picture{
+  margin-top: 0.9em;
+  animation: float 3s ease-in-out infinite;
+}
 
 @keyframes float {
   0%, 100% {
@@ -11979,4 +11984,7 @@ background: linear-gradient(135deg, #7a41db, #7542b7, #6d33b8);
   color: #ffeaff;
   transform: translateY(-5px);
   box-shadow: 0 10px 22px rgba(241, 7, 163, 0.45);
+}
+.name{
+  font-size: 1.0em;
 }
